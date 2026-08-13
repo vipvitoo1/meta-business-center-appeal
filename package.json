@@ -1,0 +1,11 @@
+{
+  "name": "meta-business-center-appeal",
+  "version": "1.0.0",
+  "description": "Meta Business Center Appeal Application",
+  "scripts": {
+    "build": "echo 'Static HTML site - no build step required'"
+  },
+  "dependencies": {
+    "@vercel/analytics": "^1.3.1"
+  }
+}
