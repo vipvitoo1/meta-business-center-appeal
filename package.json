@@ -1,0 +1,23 @@
+{
+  "name": "meta-business-center-appeal",
+  "version": "1.0.0",
+  "description": "Meta Business Center Appeal Website",
+  "main": "index.html",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/vipvitoo1/meta-business-center-appeal.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/vipvitoo1/meta-business-center-appeal/issues"
+  },
+  "homepage": "https://github.com/vipvitoo1/meta-business-center-appeal#readme",
+  "dependencies": {
+    "@vercel/analytics": "^2.0.1"
+  }
+}
